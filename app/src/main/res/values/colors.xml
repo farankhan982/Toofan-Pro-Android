@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_obsidian">#06050A</color>
+    <color name="bg_surface">#100E18</color>
+    <color name="bg_card">#161321</color>
+    <color name="gold_primary">#FFB703</color>
+    <color name="gold_amber">#D97706</color>
+    <color name="cyan_listen">#00E5FF</color>
+    <color name="violet_think">#A855F7</color>
+    <color name="emerald_ok">#10B981</color>
+    <color name="coral_warn">#F59E0B</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+</resources>
